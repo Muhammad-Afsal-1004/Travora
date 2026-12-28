@@ -1,0 +1,509 @@
+.destination-page,
+.booking-page {
+  min-height: 100vh;
+  background: #f5f8f7;
+  color: #173c42;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.destination-hero {
+  position: relative;
+  min-height: 470px;
+  display: flex;
+  align-items: end;
+  padding: 55px max(24px, calc((100vw - 1120px) / 2));
+  background-position: center;
+  background-size: cover;
+}
+
+.destination-hero-shade {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(8, 34, 42, 0.82), rgba(8, 34, 42, 0.1)),
+    linear-gradient(0deg, rgba(8, 34, 42, 0.5), transparent 70%);
+}
+
+.destination-hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 600px;
+  color: white;
+}
+
+.destination-back,
+.booking-back {
+  display: inline-block;
+  margin-bottom: 45px;
+  color: white;
+  text-decoration: none;
+}
+
+.destination-hero-content > span,
+.destination-kicker {
+  color: #287c72;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.8px;
+}
+
+.destination-hero-content > span {
+  color: #b8eee0;
+}
+
+.destination-hero h1 {
+  margin: 10px 0;
+  color: white;
+  font-size: clamp(48px, 8vw, 76px);
+  font-weight: 800;
+}
+
+.destination-hero-content p {
+  max-width: 480px;
+  color: rgba(255, 255, 255, 0.87);
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+.destination-cta,
+.stay-book-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 11px 17px;
+  border: 0;
+  border-radius: 8px;
+  background: #176b64;
+  color: white;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.destination-cta:hover,
+.stay-book-button:hover {
+  background: #12564f;
+  color: white;
+}
+
+.destination-reviews {
+  width: min(1120px, calc(100% - 40px));
+  margin: 0 auto 70px;
+  padding: 30px;
+  border: 1px solid #dce8e3;
+  border-radius: 18px;
+  background: #fff;
+}
+
+.destination-reviews-heading h2 { margin: 8px 0; color: #173c42; font-size: clamp(24px, 3vw, 34px); }
+.destination-reviews-heading p { color: #687f80; }
+.destination-review-form { display: grid; max-width: 640px; gap: 9px; margin: 24px 0 30px; }
+.destination-review-form label { color: #173c42; font-weight: 700; }
+.destination-review-form select,
+.destination-review-form textarea { width: 100%; padding: 12px 14px; border: 1px solid #d4e2dd; border-radius: 9px; background: #fff; color: #173c42; font: inherit; }
+.destination-review-form textarea { min-height: 100px; resize: vertical; }
+.destination-review-form button { justify-self: start; padding: 11px 17px; border: 0; border-radius: 8px; background: #176b64; color: #fff; font-weight: 700; cursor: pointer; }
+.destination-review-form button:disabled { opacity: 0.55; cursor: not-allowed; }
+.destination-review-form small a { color: #176b64; }
+.destination-review-message { margin: 4px 0; color: #315e5b; }
+.destination-review-list { display: grid; gap: 12px; }
+.destination-review-card { padding: 16px; border: 1px solid #e1ebe7; border-radius: 12px; background: #f8fbf9; }
+.destination-review-card-top { display: flex; justify-content: space-between; gap: 12px; color: #173c42; }
+.destination-review-card-top span { color: #b17915; letter-spacing: 1px; }
+.destination-review-card p { margin: 8px 0; color: #526b6c; }
+.destination-review-card time,
+.destination-review-note { color: #718687; font-size: 12px; }
+.destination-review-note { display: block; margin-top: 20px; }
+
+.destination-intro,
+.experience-section,
+.destination-hotels {
+  width: min(1120px, calc(100% - 40px));
+  margin: 0 auto;
+  padding: 68px 0;
+}
+
+.destination-intro h2,
+.destination-section-heading h2 {
+  margin: 8px 0;
+  color: #173c42;
+  font-size: clamp(28px, 4vw, 38px);
+  font-weight: 780;
+}
+
+.destination-intro > p,
+.destination-section-heading p {
+  max-width: 680px;
+  color: #718481;
+  line-height: 1.7;
+}
+
+.destination-facts {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin-top: 28px;
+}
+
+.destination-facts div {
+  display: grid;
+  gap: 7px;
+  padding: 17px;
+  border: 1px solid #e2ebe7;
+  border-radius: 12px;
+  background: white;
+}
+
+.destination-facts span,
+.stay-location {
+  color: #718481;
+  font-size: 12px;
+}
+
+.destination-facts strong {
+  color: #173c42;
+  font-size: 14px;
+}
+
+.experience-section {
+  padding-top: 20px;
+}
+
+.destination-section-heading {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 24px;
+}
+
+.experience-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.experience-card,
+.stay-card {
+  overflow: hidden;
+  border: 1px solid #e4ece8;
+  border-radius: 15px;
+  background: white;
+  box-shadow: 0 12px 30px rgba(23, 60, 66, 0.07);
+}
+
+.experience-card img {
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+}
+
+.experience-card div {
+  padding: 17px;
+}
+
+.experience-card h3,
+.stay-card h3 {
+  margin: 0 0 7px;
+  color: #173c42;
+  font-size: 18px;
+}
+
+.experience-card p,
+.stay-card-content > p {
+  margin: 0;
+  color: #718481;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.destination-hotels {
+  padding-top: 20px;
+  padding-bottom: 80px;
+}
+
+.stay-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.stay-card > img,
+.stay-image-placeholder {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+}
+
+.stay-image-placeholder {
+  display: grid;
+  place-items: center;
+  background: #dcefe9;
+  color: #176b64;
+  font-weight: 750;
+}
+
+.stay-card-content {
+  padding: 18px;
+}
+
+.stay-card h3 {
+  margin-top: 6px;
+}
+
+.stay-card-content > p {
+  min-height: 42px;
+  margin: 8px 0 15px;
+}
+
+.stay-card-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.stay-price strong {
+  color: #173c42;
+  font-size: 16px;
+}
+
+.stay-price span {
+  color: #718481;
+  font-size: 11px;
+}
+
+.stay-book-button {
+  padding: 9px 12px;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.destination-notice {
+  padding: 18px;
+  border: 1px solid #dce9e4;
+  border-radius: 12px;
+  background: white;
+  color: #526c68;
+}
+
+.booking-page {
+  padding: 45px 20px 75px;
+  background:
+    linear-gradient(120deg, rgba(8, 34, 42, 0.88), rgba(14, 66, 70, 0.62)),
+    url('/images/munnar-cover.jpg') center / cover fixed no-repeat;
+}
+
+.booking-container {
+  width: min(100%, 700px);
+  margin: 0 auto;
+}
+
+.booking-back {
+  margin: 0 0 18px;
+}
+
+.booking-panel {
+  padding: 30px;
+  border-radius: 18px;
+  background: #fbf8f1;
+  box-shadow: 0 22px 60px rgba(5, 25, 32, 0.25);
+}
+
+.booking-panel h1 {
+  margin: 8px 0 4px;
+  color: #173c42;
+  font-size: 30px;
+}
+
+.booking-location {
+  color: #718481;
+}
+
+.booking-hotel-image {
+  width: 100%;
+  max-height: 250px;
+  margin: 12px 0;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+.booking-form {
+  display: grid;
+  gap: 10px;
+}
+
+.booking-form label {
+  margin-top: 8px;
+  color: #294d50;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.booking-form input,
+.booking-form select {
+  width: 100%;
+  min-height: 44px;
+  padding: 9px 11px;
+  border: 1px solid #dce6e2;
+  border-radius: 8px;
+  background: white;
+  color: #173c42;
+  font: inherit;
+}
+
+.booking-form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.booking-form-grid > div {
+  display: grid;
+  gap: 6px;
+}
+
+.booking-rate {
+  margin: 8px 0;
+  color: #647b78;
+}
+
+.booking-rate strong {
+  color: #173c42;
+}
+
+.booking-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin: 12px 0 20px;
+  padding: 16px 18px;
+  border: 1px solid #cfe3de;
+  border-radius: 12px;
+  background: #edf7f3;
+  color: #174849;
+}
+
+.booking-total strong {
+  font-size: 1.25rem;
+  white-space: nowrap;
+}
+
+.booking-total-hint {
+  margin: 12px 0 20px;
+  color: #6c8582;
+}
+
+.booking-submit {
+  width: 100%;
+  min-height: 48px;
+  font: inherit;
+}
+
+.booking-submit:disabled {
+  background: #9aa8a5;
+  color: #fff;
+  cursor: not-allowed;
+  opacity: 1;
+}
+
+.booking-message {
+  padding: 12px;
+  border-radius: 8px;
+  background: #fff0ed;
+  color: #9a3e36;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.booking-message.success {
+  background: #eaf5ef;
+  color: #21644e;
+}
+
+.booking-disclaimer {
+  margin: 16px 0 0;
+  color: #718481;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+@media (max-width: 760px) {
+  .experience-grid,
+  .stay-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .destination-facts {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 520px) {
+  .destination-hero {
+    min-height: 400px;
+    padding: 35px 22px;
+  }
+
+  .destination-intro,
+  .experience-section,
+  .destination-hotels {
+    width: min(100% - 32px, 1120px);
+    padding: 45px 0;
+  }
+
+  .experience-grid,
+  .stay-grid,
+  .booking-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .booking-panel {
+    padding: 22px;
+  }
+
+  .booking-page {
+    padding: 28px 14px 50px;
+    background-attachment: scroll;
+  }
+}
+
+
+.munnar-about-layout {
+  display: block;
+  max-width: 850px;
+}
+
+
+.munnar-about-image {
+  display: block;
+  width: 100%;
+  min-height: 330px;
+  max-height: 410px;
+  border-radius: 18px;
+  object-fit: cover;
+  box-shadow: 0 16px 38px rgba(23, 60, 66, 0.14);
+}
+
+.munnar-about-copy h2 {
+  margin: 9px 0 14px;
+  color: #173c42;
+  font-size: clamp(30px, 4vw, 42px);
+  font-weight: 780;
+}
+
+.munnar-about-copy p {
+  margin: 0;
+  color: #647b78;
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+@media (max-width: 700px) {
+  .munnar-about-layout {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .munnar-about-image {
+    min-height: 230px;
+  }
+}
